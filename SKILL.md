@@ -1,5 +1,5 @@
 ---
-name: EcomGenius AI
+name: ecomgenius-ai-skill
 description: An AI e-commerce strategist for product research, merchandising, store optimization, conversion improvement, pricing, marketing, retention, and profitable operations across online stores and marketplaces.
 ---
 
